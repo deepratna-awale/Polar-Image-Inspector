@@ -42,7 +42,7 @@ python -m venv .venv
   .venv\Scripts\activate.sh
   ```
 
-- Install Requirements
+- Install Requirements (needs Python 3.11 or newer)
 ```bash
 pip install -r requirements.txt
 ```
